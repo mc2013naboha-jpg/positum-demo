@@ -1,0 +1,78 @@
+/* Shared small-screen layout for both prototype cabinets. */
+body.client .brand img { width:110px; height:110px; border-radius:0; object-fit:cover; }
+body.psychologist .client-identity .large-avatar { flex:0 0 64px; width:64px; height:64px; border:0; padding:0; overflow:hidden; cursor:pointer; }
+body.psychologist .client-identity .large-avatar:focus-visible { outline:3px solid #90a55d; outline-offset:3px; }
+@media (max-width:760px) {
+  html, body { width:100%; min-width:0; }
+  body.psychologist .app, body.client .layout { width:100%; display:block; min-height:100vh; }
+  body.psychologist .sidebar, body.client .sidebar { display:block; width:100%; padding:12px 14px 14px; border-right:0; border-bottom:1px solid #e9dfd0; }
+  body.psychologist .sidebar::before, body.psychologist .sidebar::after { display:none; }
+  body.psychologist .brand, body.client .brand { display:flex; flex-direction:row; justify-content:flex-start; align-items:center; padding:0; }
+  body.psychologist .brand img, body.client .brand img { width:76px; height:76px; object-fit:cover; border-radius:0; }
+  body.psychologist .sidebar-bottom, body.client .sidebar-foot { display:none; }
+  body.psychologist .nav, body.client .nav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:9px 0 0; overflow:visible; }
+  body.psychologist .nav button, body.client .nav button { min-width:0; min-height:48px; display:flex; align-items:center; justify-content:flex-start; gap:5px; padding:8px; border-radius:12px; font-size:12px; line-height:1.2; text-align:left; white-space:normal; overflow-wrap:anywhere; }
+  body.psychologist .nav .icon, body.client .nav .icon { display:inline-block; flex:0 0 20px; width:20px; font-size:17px; text-align:center; }
+  body.psychologist main, body.client main { width:100%; min-width:0; padding:22px 14px 32px; }
+  body.psychologist .topbar { margin:0 0 22px; }
+  body.psychologist .topbar .primary { width:100%; min-width:0; min-height:48px; padding:15px; font-size:16px; }
+  body.psychologist .welcome { margin:0 0 22px; }
+  body.psychologist .welcome h1, body.client .top h1 { font-size:clamp(34px,9vw,42px); line-height:1.05; overflow-wrap:anywhere; }
+  body.psychologist .welcome p, body.client .top p { font-size:15px; }
+  body.psychologist .dashboard-grid, body.psychologist .client-grid, body.client .grid, body.client .form-grid { grid-template-columns:minmax(0,1fr); gap:15px; }
+  body.psychologist .empty-view { min-height:0; padding:20px 16px; }
+  body.psychologist .progress-card, body.psychologist .clients-card, body.psychologist .quote-card, body.client .card { min-width:0; padding:20px; }
+  body.psychologist .session-card { min-height:290px; padding:20px; }
+  body.psychologist .session-row { margin-top:28px; gap:12px; }
+  body.psychologist .session-time { font-size:42px; padding-right:12px; }
+  body.psychologist .session-client { min-width:0; font-size:22px; }
+  body.psychologist .session-client small { font-size:13px; }
+  body.psychologist .session-actions { left:20px; bottom:20px; max-width:76%; }
+  body.psychologist .join { min-height:44px; font-size:13px; padding:12px; }
+  body.psychologist .progress-body { flex-wrap:wrap; }
+  body.psychologist .quote-card { min-height:260px; }
+  body.psychologist .quote-card .quote { max-width:68%; font-size:22px; }
+  body.psychologist #home .client-row { grid-template-columns:40px minmax(0,1fr) auto; gap:8px; }
+  body.psychologist .client-avatar { width:38px; height:38px; }
+  body.psychologist .client-name { font-size:18px; }
+  body.psychologist .client-row .client-update { grid-column:2; justify-self:start; margin-left:0; }
+  body.psychologist .client-row .chevron { grid-column:3; grid-row:1; }
+  body.psychologist .client-hero, body.psychologist .assigned-row { align-items:flex-start; flex-wrap:wrap; }
+  body.psychologist .client-hero { display:flex; flex-direction:column; gap:16px; }
+  body.psychologist .client-identity { width:100%; align-items:center; gap:14px; min-width:0; }
+  body.psychologist .client-identity .large-avatar { flex:0 0 64px; width:64px; height:64px; border-radius:18px; }
+  body.psychologist .client-identity > div { min-width:0; }
+  body.psychologist .client-identity h2 { font-size:clamp(28px,8vw,36px); line-height:1.1; overflow-wrap:anywhere; }
+  body.psychologist .client-hero-actions { width:100%; display:flex; flex-direction:column; align-items:stretch; }
+  body.psychologist .client-hero-actions button { width:100%; min-height:44px; }
+  body.psychologist .client-hero-actions, body.psychologist .assignment-actions { justify-content:flex-start; }
+  body.psychologist .directory-client { flex-wrap:wrap; }
+  body.psychologist .calendar-workspace, body.client .calendar-workspace { padding:16px; overflow:visible; }
+  body.psychologist .calendar-head, body.client .calendar-head { flex-wrap:wrap; align-items:flex-start; gap:12px; }
+  body.psychologist .calendar-title, body.client .calendar-title { flex-wrap:wrap; }
+  body.psychologist #month-view, body.client .calendar-scroll { max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  body.psychologist .month-grid, body.psychologist .weekdays, body.client .month-grid, body.client .weekdays { min-width:420px; }
+  body.psychologist .calendar-day, body.client .calendar-day { min-height:82px; padding:5px; }
+  body.psychologist .calendar-event, body.client .calendar-event { padding:5px; font-size:10px; }
+  body.psychologist .year-grid, body.client .year-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  body.psychologist .modal-backdrop { padding:12px; }
+  body.psychologist .modal { width:100%; max-height:calc(100dvh - 24px); overflow-y:auto; padding:20px; }
+  body.psychologist .format-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  body.psychologist .modal-actions { flex-wrap:wrap; }
+  body.psychologist .modal-actions button { min-height:44px; }
+  body.psychologist .note-reader, body.psychologist .note-editor, body.client .note-reader, body.client .note-editor { min-width:0; padding:18px; }
+  body.psychologist .notes-layout, body.client .notes-layout, body.client .diary-layout { grid-template-columns:minmax(0,1fr); }
+  body.client .top { gap:12px; }
+  body.client .session { min-height:230px; }
+  body.client .task-row { align-items:flex-start; flex-wrap:wrap; }
+  body.client .emotion-week-head, body.client .diary-reader-head { flex-wrap:wrap; }
+  body.client .emotion-week-grid { max-width:100%; grid-template-columns:repeat(7,minmax(56px,1fr)); overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  body.client .calendar-dialog, body.client .emotion-dialog { max-height:calc(100dvh - 24px); }
+  body.client .emotion-dialog textarea, body.client .calendar-dialog textarea, body.client .note-editor textarea, body.client .note-editor input, body.psychologist .input { font-size:16px; }
+  body.client .calendar-time-row { flex-wrap:wrap; }
+  body.client .calendar-time-row input, body.client .calendar-time-row select { flex:1 1 130px; }
+}
+@media (max-width:360px) {
+  body.psychologist .nav, body.client .nav { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  body.psychologist .progress-card, body.psychologist .clients-card, body.psychologist .quote-card, body.client .card { padding:16px; }
+}
