@@ -11,6 +11,7 @@ body.psychologist .client-identity .large-avatar:focus-visible { outline:3px sol
   body.psychologist .brand img, body.client .brand img { width:76px; height:76px; object-fit:cover; border-radius:0; }
   body.psychologist .sidebar-bottom, body.client .sidebar-foot { display:none; }
   body.psychologist .nav, body.client .nav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:9px 0 0; overflow:visible; }
+  body.psychologist .nav { grid-template-columns:repeat(2,minmax(0,1fr)); }
   body.psychologist .nav button, body.client .nav button { min-width:0; min-height:48px; display:flex; align-items:center; justify-content:flex-start; gap:5px; padding:8px; border-radius:12px; font-size:12px; line-height:1.2; text-align:left; white-space:normal; overflow-wrap:anywhere; }
   body.psychologist .nav .icon, body.client .nav .icon { display:inline-block; flex:0 0 20px; width:20px; font-size:17px; text-align:center; }
   body.psychologist main, body.client main { width:100%; min-width:0; padding:22px 14px 32px; }
