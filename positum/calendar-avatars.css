@@ -1,0 +1,17 @@
+.calendar-client-picker{position:relative}
+.calendar-client-picker summary{display:flex;align-items:center;gap:12px;min-height:58px;padding:10px 15px;border:1px solid var(--line);border-radius:16px;background:#fffdf8;cursor:pointer;list-style:none;color:var(--ink)}
+.calendar-client-picker summary::-webkit-details-marker{display:none}
+.calendar-client-picker summary::after{content:'⌄';margin-left:auto;font-size:22px;line-height:1}
+.calendar-client-picker summary:focus-visible,.calendar-client-option:focus-visible{outline:3px solid #9aae6e;outline-offset:2px}
+.calendar-client-menu{position:absolute;z-index:5;left:0;right:0;top:calc(100% + 6px);display:grid;gap:3px;padding:7px;background:#fffdf8;border:1px solid var(--line);border-radius:15px;box-shadow:0 10px 24px rgba(49,54,31,.16)}
+.calendar-client-option{display:flex;align-items:center;gap:12px;width:100%;padding:8px;border:0;border-radius:10px;background:transparent;text-align:left;color:var(--ink);font-weight:700}
+.calendar-client-option:hover,.calendar-client-option[aria-pressed=true]{background:#e8efd9}
+.calendar-client-picker .recipient-avatar,.calendar-event .recipient-avatar{display:inline-flex;flex:none;align-items:center;justify-content:center;overflow:hidden;border-radius:50%;background:#faf7ed}
+body.psychologist .calendar-client-picker .recipient-avatar{width:36px;height:36px;flex-basis:36px}
+.calendar-event[data-calendar-client]{display:flex;align-items:center;gap:5px}
+body.psychologist .calendar-event .recipient-avatar{width:24px;height:24px;flex-basis:24px}
+.calendar-client-picker .recipient-avatar img,.calendar-event .recipient-avatar img{width:100%;height:100%;object-fit:cover}
+.calendar-event-label{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-theme=dark] .calendar-client-picker summary,html[data-theme=dark] .calendar-client-menu{background:#303a31;color:#f3efdf;border-color:#536054}
+html[data-theme=dark] .calendar-client-option{color:#f3efdf}
+html[data-theme=dark] .calendar-client-option:hover,html[data-theme=dark] .calendar-client-option[aria-pressed=true]{background:#586c4e}
