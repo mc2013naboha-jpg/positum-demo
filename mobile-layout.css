@@ -1,5 +1,6 @@
 /* Shared small-screen layout for both prototype cabinets. */
 body.client .brand img { width:110px; height:110px; border-radius:0; object-fit:cover; }
+body.psychologist .topbar[hidden] { display:none !important; }
 body.psychologist .client-identity .large-avatar { flex:0 0 64px; width:64px; height:64px; border:0; padding:0; overflow:hidden; cursor:pointer; }
 body.psychologist .client-identity .large-avatar:focus-visible { outline:3px solid #90a55d; outline-offset:3px; }
 @media (max-width:760px) {
